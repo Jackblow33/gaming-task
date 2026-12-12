@@ -72,7 +72,7 @@ tar -xzf $BUILD.tar.gz
 cd $BUILD
 # ??? #    ./install.sh
 proton-ge-custom --version
-]
+}
 
 # Enabling
 # Right click any game in Steam and click Properties.
