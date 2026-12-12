@@ -2,7 +2,7 @@
 
 # Debian Steam install
 # steam-0.1.sh
-# 2025-05-30
+# 2026-12-11
 
 install_steam() {
 sudo dpkg --add-architecture i386 && sudo apt update
