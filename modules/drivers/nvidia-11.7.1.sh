@@ -4,7 +4,7 @@
 #!/bin/bash
 
 # nvidia-11.7.1.sh
-# 2025-05-30
+# 2026-12-16
 
 SH_VER="nvidia-11.7.1.sh"
 
@@ -13,7 +13,7 @@ SH_VER="nvidia-11.7.1.sh"
 
 USR=$(logname)
 SH_PATH="/home/$USR/gaming-task"
-NV_VER="575.57.08"  # Default Nvidia Driver version  # Previous: NV_VER="570.133.07"
+NV_VER="575.57.08"  # Default Nvidia Driver version  # Previous: NV_VER="570.133.07" # Current 620.85.02
 driver_dir="/home/$USR/gaming-task/modules/drivers/NVIDIA-drivers-archives"
 TIMESTAMP=$(date +%Y%m%d.%R)
 
